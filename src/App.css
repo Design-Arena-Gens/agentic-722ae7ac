@@ -1,0 +1,97 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem 4rem;
+}
+
+.content {
+  width: min(960px, 100%);
+  display: grid;
+  gap: 2.5rem;
+}
+
+.hero {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 1.5rem;
+  padding: 2.5rem 2rem;
+  border: 1px solid rgba(99, 102, 241, 0.15);
+  box-shadow: 0 30px 60px -30px rgba(15, 23, 42, 0.35);
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin-bottom: 1rem;
+  color: #1d4ed8;
+}
+
+.hero p {
+  margin: 0 auto;
+  max-width: 40rem;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.plan-section {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.plan-section h2,
+.details h2 {
+  font-size: 1.6rem;
+  color: #111827;
+  margin: 0;
+}
+
+.details {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 1.5rem;
+  padding: 2.25rem 2rem;
+  border: 1px solid rgba(59, 130, 246, 0.18);
+  box-shadow: 0 20px 48px -26px rgba(37, 99, 235, 0.4);
+}
+
+.details ul {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.details li {
+  position: relative;
+  padding-left: 1.75rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.details li::before {
+  content: '';
+  position: absolute;
+  left: 0.4rem;
+  top: 0.7rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+}
+
+strong {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+@media (max-width: 720px) {
+  .page {
+    padding-top: 2.5rem;
+  }
+
+  .hero,
+  .details {
+    padding: 2rem 1.5rem;
+  }
+}

@@ -1,0 +1,84 @@
+.plan-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  padding: 1.5rem;
+  background: linear-gradient(180deg, #ffffff 0%, #eef3ff 100%);
+  border-radius: 1.5rem;
+  border: 1px solid rgba(99, 102, 241, 0.1);
+  box-shadow: 0 24px 60px -24px rgba(15, 23, 42, 0.25);
+}
+
+.floor-plan {
+  width: min(100%, 780px);
+  display: block;
+}
+
+.exterior {
+  fill: #edf2f7;
+  stroke: #2b50aa;
+  stroke-width: 4;
+}
+
+.room {
+  fill: #c7d2fe;
+  stroke: #1e3a8a;
+  stroke-width: 3;
+}
+
+.hall {
+  fill: #bfdbfe;
+  stroke: #1d4ed8;
+  stroke-width: 3;
+}
+
+.stairs {
+  fill: #e0f2fe;
+  stroke: #0f172a;
+  stroke-width: 2;
+}
+
+.stairs-step {
+  stroke: rgba(15, 23, 42, 0.4);
+  stroke-width: 1.5;
+}
+
+.label {
+  font-size: 14px;
+  fill: #0f172a;
+  text-anchor: middle;
+  font-weight: 600;
+}
+
+.hall-label {
+  font-size: 15px;
+}
+
+.stairs-label {
+  font-size: 12px;
+}
+
+.dimension-group {
+  fill: none;
+}
+
+.dimension-line {
+  stroke: #6366f1;
+  stroke-width: 2;
+  stroke-dasharray: 6 6;
+}
+
+.dimension-tick {
+  stroke: #4338ca;
+  stroke-width: 2;
+}
+
+.dimension-label {
+  font-size: 13px;
+  fill: #312e81;
+  font-weight: 600;
+}
+
+.dimension-label.vertical {
+  writing-mode: vertical-rl;
+  text-anchor: middle;
+}
